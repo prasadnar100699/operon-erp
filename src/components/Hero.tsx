@@ -44,9 +44,10 @@ export default function Hero() {
             transition={{ duration: 0.6 }}
             className="flex flex-col justify-center"
           >
-            <div className="inline-block bg-[#dbeafe] text-primary text-[12px] font-bold px-3 py-1 rounded-full mb-4 uppercase tracking-wider w-fit">
+            {/* Trusted by 200+ Traders */}
+            {/* <div className="inline-block bg-[#dbeafe] text-primary text-[12px] font-bold px-3 py-1 rounded-full mb-4 uppercase tracking-wider w-fit">
               Trusted by 200+ Traders
-            </div>
+            </div> */}
             <h1 className="text-[42px] font-extrabold text-[#0f172a] leading-[1.1] mb-4">
               Import-Export <br />
               Management <span className="text-primary">Simplified.</span>
